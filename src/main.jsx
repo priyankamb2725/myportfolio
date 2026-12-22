@@ -4,7 +4,7 @@ import { createRoot } from "react-dom/client";
 import "./styles.css";
 
 const projects = [
- {n:"01",name:"MediCore",type:"Healthcare · Frontend UI",desc:"A patient-focused hospital management experience designed to make appointments and everyday healthcare services simpler and more accessible.",tags:["React","HTML","CSS","UI Design"],tone:"mint",url:"https://github.com/priyankamb2725/Medicore",Website:"http://medicore-olive.vercel.app/"},
+ {n:"01",name:"MediCore",type:"Healthcare · Frontend UI",desc:"A patient-focused hospital management experience designed to make appointments and everyday healthcare services simpler and more accessible.",tags:["React","HTML","CSS","UI Design"],tone:"mint",url:"http://medicore-olive.vercel.app/"},
  {n:"02",name:"SmartCrop AI",type:"AI · Machine Learning",desc:"An AI-powered crop advisory concept bringing soil information and regional context together to support informed crop decisions, with multilingual and voice-friendly interaction.",tags:["Python","Machine Learning","OCR","FastAPI"],tone:"peach",url:"#contact"},
  {n:"03",name:"Heritage GPT",type:"Generative AI · Research",desc:"A heritage-focused question-answering project exploring how generative AI can make cultural and historical information easier to discover.",tags:["Python","LLMs","Google Colab","Research"],tone:"lilac",url:"https://github.com/priyankamb2725/AI-Projects"}
 ];
